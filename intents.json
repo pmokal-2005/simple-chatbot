@@ -1,0 +1,124 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening"
+      ],
+      "responses": [
+        "Hello 😊 I am your Math Chatbot!",
+        "Hi! Ready to solve math problems?"
+      ]
+    },
+
+    {
+      "tag": "capabilities",
+      "patterns": [
+        "what can you do",
+        "what are your features",
+        "how can you help me",
+        "what math can you solve"
+      ],
+      "responses": [
+        "I can perform math operations like addition, subtraction, multiplication, division, square, factorial, prime check and more."
+      ]
+    },
+
+    {
+      "tag": "addition",
+      "patterns": [
+        "add",
+        "addition",
+        "add numbers",
+        "add two numbers",
+        "sum",
+        "sum of numbers",
+        "plus",
+        "calculate addition"
+      ],
+      "responses": [
+        "Please enter two or more numbers to add."
+      ]
+    },
+
+    {
+      "tag": "subtraction",
+      "patterns": [
+        "subtract",
+        "subtraction",
+        "minus",
+        "difference",
+        "calculate subtraction"
+      ],
+      "responses": [
+        "Please enter two numbers to subtract."
+      ]
+    },
+
+    {
+      "tag": "multiplication",
+      "patterns": [
+        "multiply",
+        "multiplication",
+        "product",
+        "times",
+        "calculate multiplication"
+      ],
+      "responses": [
+        "Please enter two or more numbers to multiply."
+      ]
+    },
+
+    {
+      "tag": "division",
+      "patterns": [
+        "divide",
+        "division",
+        "quotient",
+        "calculate division"
+      ],
+      "responses": [
+        "Please enter two numbers to divide."
+      ]
+    },
+
+    {
+      "tag": "square",
+      "patterns": [
+        "square",
+        "square of number"
+      ],
+      "responses": [
+        "Please enter a number to find its square."
+      ]
+    },
+
+    {
+      "tag": "factorial",
+      "patterns": [
+        "factorial",
+        "fact"
+      ],
+      "responses": [
+        "Please enter a number to find its factorial."
+      ]
+    },
+
+    {
+      "tag": "bye",
+      "patterns": [
+        "bye",
+        "exit",
+        "goodbye"
+      ],
+      "responses": [
+        "Goodbye 👋 Keep practicing math!"
+      ]
+    }
+  ]
+}

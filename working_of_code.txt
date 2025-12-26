@@ -1,0 +1,185 @@
+
+
+STEP-BY-STEP INSTRUCTIONS
+How to Run the Basic Math Chatbot (5 Files)
+
+
+Files Required (ALL MUST BE PRESENT)
+
+Create **one folder** (example name: `basic_chatbot`).
+
+Inside that folder, place **ALL the following 5 files together
+basic_chatbot/
+│
+├── intents.json
+├── p2.py
+├── gui_chatbot_ml.py
+├── chatbot_model.pkl
+├── vectorizer.pkl
+
+ All files must be in the same folder
+ Do not rename the files
+
+
+
+
+ 2. System Requirements
+
+ Software Needed
+
+* Python **3.9 or higher**
+* Works on Windows / Linux / macOS
+
+Check Python Installation
+
+Open Command Prompt / Terminal and type:
+
+```bash
+python --version
+```
+
+If Python is not installed:
+
+* Download from python.org
+* ✔ Tick **“Add Python to PATH”** during installation
+
+---
+
+##  3. Install Required Python Libraries (ONE TIME ONLY)
+
+Run this command in Command Prompt / Terminal:
+
+```bash
+pip install scikit-learn nltk
+```
+
+Notes:
+
+* `tkinter` comes pre-installed with Python
+* No other libraries are required
+
+---
+
+##  4. Purpose of Each File (Simple Explanation)
+
+###  `intents.json`
+
+* Contains chatbot questions and replies
+* Defines what the chatbot understands (hello, add, bye, etc.)
+
+---
+
+### `p2.py` (Training File)
+
+* Reads `intents.json`
+* Trains the Machine Learning model
+* Creates:
+
+  * `chatbot_model.pkl`
+  * `vectorizer.pkl`
+
+**Must be run first (if model files are not present)**
+
+---
+
+###  `chatbot_model.pkl`
+
+* Saved trained ML model
+* Used by the chatbot to understand user intent
+
+---
+
+###  `vectorizer.pkl`
+
+* Converts user text into numeric format for ML
+
+---
+
+###  `gui_chatbot_ml.py`
+
+* Main chatbot program
+* Opens GUI window
+* Handles:
+
+  * greetings using ML
+  * math calculations using logic
+
+---
+
+## 5. How to Run the Chatbot (STEP-BY-STEP)
+
+###  STEP 1: Open Command Prompt / Terminal
+
+Navigate to the folder where all files are stored:
+
+```bash
+cd path/to/basic_chatbot
+```
+
+Example (Windows):
+
+```bash
+cd Desktop\basic_chatbot
+```
+
+---
+
+###  STEP 2: Train the Chatbot Model (Run ONCE)
+
+ Run this **only if `chatbot_model.pkl` and `vectorizer.pkl` are missing or need retraining**.
+
+```bash
+python p2.py
+```
+
+Expected Output:
+
+```
+Training complete! Model saved.
+```
+
+This creates:
+
+* `chatbot_model.pkl`
+* `vectorizer.pkl`
+
+---
+
+###  STEP 3: Run the Chatbot GUI
+
+Now start the chatbot:
+
+```bash
+python gui_chatbot_ml.py
+```
+
+---
+
+##  6. How to Use the Chatbot
+
+After the GUI opens, try typing:
+
+```
+hello
+add
+200 and 400
+multiply 3 4
+bye
+```
+
+### Example Output:
+
+```
+You: 200 and 400
+Chatbot: The sum is 600
+```
+
+---
+
+##  FINAL RUN ORDER (MOST IMPORTANT)
+
+```
+1. python p2.py        (only once or when retraining)
+2. python gui_chatbot_ml.py
+```
+
